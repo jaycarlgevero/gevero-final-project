@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="The personal portfolio of Jay Carl E. Gevero — an IT student, builder, and curious problem-solver.">
+  <title>Jay Carl E. Gevero — Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0b0d12",
+            panel: "#121620",
+            panelSoft: "#171d29",
+            line: "#283142",
+            muted: "#9aa6b8",
+            paper: "#f4f6fb",
+            rose: "#f05b78",
+            roseSoft: "#ff8da1"
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"]
+          },
+          boxShadow: {
+            glow: "0 0 55px rgba(240, 91, 120, .13)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="min-h-screen overflow-x-hidden bg-ink font-sans text-paper antialiased selection:bg-rose selection:text-ink">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-ink/85 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8" aria-label="Main navigation">
+      <a href="#home" class="font-display text-lg font-bold tracking-tight" aria-label="Jay Carl Gevero home">
+        JCG<span class="text-rose">.</span>
+      </a>
+
+      <button id="menu-button" class="rounded-lg border border-line px-3 py-2 text-sm text-paper md:hidden"
+              type="button" aria-expanded="false" aria-controls="nav-links">
+        <span id="menu-label">Menu</span>
+      </button>
+
+      <div id="nav-links" class="nav-links hidden items-center gap-7 text-sm text-muted md:flex">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#video">Introduction</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="rounded-full border border-rose/50 px-4 py-2 text-rose transition hover:bg-rose hover:text-ink" href="#contact">Let's connect</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero-grid relative flex min-h-[92svh] items-center scroll-mt-24 px-5 pb-16 pt-32 sm:px-8">
+      <div class="pointer-events-none absolute -right-24 top-28 h-72 w-72 rounded-full bg-rose/10 blur-3xl" aria-hidden="true"></div>
+      <div class="relative mx-auto grid w-full max-w-7xl items-center gap-14 lg:grid-cols-[1.15fr_.85fr]">
+        <div class="max-w-3xl">
+          <p class="mb-6 flex items-center gap-3 font-mono text-xs uppercase tracking-[.22em] text-rose">
+            <span class="h-px w-8 bg-rose"></span>
+            IT student · builder · always figuring it out
+          </p>
+          <h1 class="font-display text-5xl font-bold leading-[1.04] tracking-[-.055em] sm:text-7xl lg:text-[5.5rem]">
+            Jay Carl<br>
+            <span class="text-gradient">E. Gevero.</span>
+          </h1>
+          <p class="mt-7 max-w-xl text-lg leading-8 text-muted sm:text-xl">
+            I like turning “what if?” ideas into things people can actually click, use, and experience.
+          </p>
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <a href="#projects" class="rounded-full bg-rose px-6 py-3 text-sm font-semibold text-ink transition hover:-translate-y-1 hover:bg-roseSoft">Explore my work <span aria-hidden="true">↗</span></a>
+            <a href="#about" class="rounded-full border border-line px-6 py-3 text-sm font-semibold text-paper transition hover:border-rose/70">A little about me</a>
+          </div>
+          <p class="mt-12 font-mono text-[11px] uppercase tracking-[.18em] text-muted">BSIT · Section 2D · Philippines</p>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-sm lg:mr-8">
+          <div class="absolute -inset-3 rotate-3 rounded-[2rem] border border-rose/30"></div>
+          <div class="relative overflow-hidden rounded-[1.7rem] border border-line bg-panel p-3 shadow-glow">
+            <img src="images/profile.jpg" width="720" height="900"
+                 class="profile-photo aspect-[4/5] w-full rounded-[1.2rem] object-cover"
+                 alt="Jay Carl E. Gevero profile photo"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="photo-fallback aspect-[4/5] place-items-center rounded-[1.2rem] bg-panelSoft p-8 text-center" style="display:none" aria-hidden="true">
+              <div>
+                <span class="font-mono text-xs uppercase tracking-[.2em] text-rose">Your photo goes here</span>
+                <p class="mt-3 font-display text-3xl font-bold">JCG<span class="text-rose">.</span></p>
+                <p class="mt-2 text-sm text-muted">Add images/profile.jpg</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between px-2 pb-1 pt-4">
+              <span class="font-mono text-[10px] uppercase tracking-[.18em] text-muted">Currently building</span>
+              <span class="flex items-center gap-2 text-xs text-paper"><span class="h-2 w-2 rounded-full bg-rose"></span> My next idea</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 font-mono text-[10px] uppercase tracking-[.2em] text-muted md:block">Scroll to explore ↓</a>
+    </section>
+
+    <section id="video" class="scroll-mt-24 border-y border-line/70 bg-panel/55 px-5 py-24 sm:px-8">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.7fr_1.3fr] lg:items-center">
+        <div>
+          <p class="eyebrow">01 — Meet me</p>
+          <h2 class="section-title mt-4">A quick hello,<br><span class="text-rose">in my own words.</span></h2>
+          <p class="mt-5 max-w-md leading-7 text-muted">A short introduction to who I am, what I enjoy making, and one project I’m proud to share.</p>
+        </div>
+        <div class="media-frame overflow-hidden rounded-2xl border border-line bg-ink p-2">
+          <video class="aspect-video w-full rounded-xl bg-black object-cover" controls preload="metadata"
+                 src="videos/intro.mp4" aria-label="Jay Carl Gevero's short video introduction">
+            Your browser does not support the video element.
+          </video>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="about" class="scroll-mt-24 px-5 py-24 sm:px-8">
+      <div class="mx-auto max-w-7xl">
+        <p class="eyebrow">02 — The person behind the screen</p>
+        <div class="mt-5 grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
+          <div>
+            <h2 class="section-title">Not just the<br>things I <span class="text-rose">build.</span></h2>
+            <div class="mt-8 rounded-2xl border border-line bg-panel p-6">
+              <p class="font-mono text-xs uppercase tracking-[.18em] text-rose">A small reminder</p>
+              <p class="mt-3 font-display text-2xl font-medium leading-snug">“Learn it. Break it down. Make it work. Make it better.”</p>
+            </div>
+          </div>
+          <div class="space-y-6 text-[15px] leading-8 text-muted">
+            <p>
+              I’m Jay Carl E. Gevero, a BSIT student from Roxas City, Capiz. I’m the kind of person who gets curious about how things work behind the screen — then ends up experimenting until an idea becomes a working project.
+            </p>
+            <p>
+              My interest in technology grew through hands-on tinkering: building small websites, exploring automation, and learning how different parts of software fit together. I enjoy the process as much as the result, especially when a confusing problem finally starts to make sense.
+            </p>
+            <p>
+              I’m still learning, and that’s part of the point. Every assignment, bug, and side project gives me another chance to improve how I think, design, and build.
+            </p>
+            <div class="grid gap-4 border-t border-line pt-6 sm:grid-cols-2">
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-[.18em] text-rose">From</p>
+                <p class="mt-2 text-paper">Roxas City, Capiz, Philippines</p>
+              </div>
+              <div>
+                <p class="font-mono text-[10px] uppercase tracking-[.18em] text-rose">Currently into</p>
+                <p class="mt-2 text-paper">Web UI, automation, game systems, and creative coding</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="scroll-mt-24 bg-panel/55 px-5 py-24 sm:px-8">
+      <div class="mx-auto max-w-7xl">
+        <p class="eyebrow">03 — What I work with</p>
+        <h2 class="section-title mt-4">Tools in my<br><span class="text-rose">everyday stack.</span></h2>
+        <p class="mt-5 max-w-xl leading-7 text-muted">A snapshot of technologies and workflows I’ve used in schoolwork and personal experiments. I’m always adding to this list as I learn.</p>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-3">
+          <article class="skill-card">
+            <span class="skill-index">01 / CODE</span>
+            <h3 class="mt-5 font-display text-xl font-semibold">Development</h3>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li>
+              <li class="tag">Node.js</li><li class="tag">Lua / Luau</li>
+            </ul>
+            <p class="mt-5 text-sm leading-6 text-muted">Building web pages, small applications, and interactive game-related systems.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">02 / DESIGN</span>
+            <h3 class="mt-5 font-display text-xl font-semibold">Web & UI</h3>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">Tailwind CSS</li><li class="tag">Figma</li><li class="tag">Responsive Layout</li>
+              <li class="tag">CSS Grid</li><li class="tag">Flexbox</li>
+            </ul>
+            <p class="mt-5 text-sm leading-6 text-muted">Turning layouts and ideas into clean, usable interfaces.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-index">03 / WORKFLOW</span>
+            <h3 class="mt-5 font-display text-xl font-semibold">Tools & workflows</h3>
+            <ul class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">Git & GitHub</li><li class="tag">VS Code</li><li class="tag">Discord.js</li>
+              <li class="tag">Vercel</li><li class="tag">Windows</li>
+            </ul>
+            <p class="mt-5 text-sm leading-6 text-muted">Testing, debugging, version control, and learning by building.</p>
+          </article>
+        </div>
+        <!-- TODO: Remove any tool you have not personally used and add skills you can confidently explain. -->
+      </div>
+    </section>
+
+    <section id="projects" class="scroll-mt-24 px-5 py-24 sm:px-8">
+      <div class="mx-auto max-w-7xl">
+        <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p class="eyebrow">04 — Selected work</p>
+            <h2 class="section-title mt-4">Things I’ve<br><span class="text-rose">put together.</span></h2>
+          </div>
+          <p class="max-w-sm text-sm leading-7 text-muted">A mix of school projects and personal experiments. Each one taught me something different.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-2">
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <!-- TODO: Add a screenshot of your business card website at images/business-card.png. -->
+              <img src="images/business-card.png" width="900" height="600" loading="lazy"
+                   alt="Personal business card website created with HTML and CSS"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="project-placeholder" style="display:none" aria-hidden="true"><span>PROJECT IMAGE / 01</span></div>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">01 — Web development Project</p>
+              <h3 class="mt-4 font-display text-2xl font-bold">Business Card</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">A personal business card webpage built with HTML and CSS. It presents personal information in a clean layout while practicing page structure, styling, and positioning.</p>
+              <p class="mt-4 text-sm leading-6 text-paper"><strong class="text-rose">My role:</strong> Front-end developer.</p>
+              <div class="mt-5 flex flex-wrap gap-2"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Web Design</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="images/hsr-gallery.jpg" width="900" height="600" loading="lazy"
+                   alt="Honkai Star Rail character gallery website made with CSS Grid and Flexbox"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="project-placeholder" style="display:none" aria-hidden="true"><span>PROJECT IMAGE / 02</span></div>
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow">02 — Web design Project2</p>
+              <h3 class="mt-4 font-display text-2xl font-bold">Honkai: Star Rail Character Gallery</h3>
+              <p class="mt-3 text-sm leading-7 text-muted">A themed character gallery inspired by Honkai: Star Rail, created to showcase selected characters while practicing CSS Grid, Flexbox, image presentation, and visual hierarchy.</p>
+              <p class="mt-4 text-sm leading-6 text-paper"><strong class="text-rose">My role:</strong> Designer and front-end developer.</p>
+              <div class="mt-5 flex flex-wrap gap-2"><span class="tag">HTML</span><span class="tag">CSS Grid</span><span class="tag">Flexbox</span></div>
+            </div>
+          </article>
+
+          <article class="project-card lg:col-span-2">
+            <div class="project-image-wrap">
+              <img src="images/campus-connect.png" width="1200" height="720" loading="lazy"
+                   alt="Campus Connect project interface showing its campus-focused features"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+              <div class="project-placeholder" style="display:none" aria-hidden="true"><span>PROJECT IMAGE / 03</span></div>
+            </div>
+            <div class="project-copy">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="eyebrow">03 — Ma'am Jhen Project</span><span class="font-mono text-xs text-muted">EMERGING TECHNOLOGY</span>
+              </div>
+              <h3 class="mt-4 font-display text-3xl font-bold">Campus Connect</h3>
+              <p class="mt-4 max-w-2xl leading-7 text-muted">Campus Connect is a UI/UX prototype designed to demonstrate an AI-powered campus service desk system. It provides three user roles: Employee, Agent, and Admin, each with dedicated features and workflows. Employees can use AI self-service, submit support tickets, and track requests. Agents can manage ticket queues, monitor SLA timers, and use an AI Copilot. Administrators can oversee automation, review AI rules, manage privacy controls, and monitor audit logs.</p>
+              <p class="mt-4 text-sm leading-6 text-paper"><strong class="text-rose">My role:</strong> AI and Emerging Tech Specialist.</p>
+              <div class="mt-5 flex flex-wrap gap-2"><span class="tag">AI</span><span class="tag">Design Prototype</span><span class="tag">Research</span><span class="tag">Project Collaboration</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="scroll-mt-24 border-t border-line bg-panel/55 px-5 py-24 sm:px-8">
+      <div class="mx-auto max-w-7xl">
+        <p class="eyebrow">05 — Get in touch</p>
+        <div class="mt-5 grid gap-12 lg:grid-cols-[1fr_.8fr]">
+          <div>
+            <h2 class="font-display text-5xl font-bold leading-[1.05] tracking-[-.05em] sm:text-7xl">Have an idea?<br><span class="text-gradient">Let’s talk.</span></h2>
+            <p class="mt-7 max-w-lg leading-7 text-muted">I’m always up for learning something new, sharing ideas, or working on a project that makes me think. Thanks for taking the time to look through my work.</p>
+            <p class="mt-8 font-display text-xl text-paper">Until the next build — Jay.</p>
+          </div>
+          <div class="space-y-3">
+            <a class="contact-link" href="mailto:jaycarlgevero0@gmail.com"><span><span class="contact-label">EMAIL</span><span class="contact-value">jaycarlgevero0@gmail.com</span></span><span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://github.com/jaycarlgevero" target="_blank" rel="noopener noreferrer"><span><span class="contact-label">GITHUB</span><span class="contact-value">https://github.com/jaycarlgevero</span></span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="px-5 py-7 sm:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-3 text-xs text-muted sm:flex-row">
+      <p>© <span id="year">2026</span> Jay Carl E. Gevero. Built by me, one iteration at a time.</p>
+      <a href="#home" class="font-mono uppercase tracking-[.15em] transition hover:text-rose">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector("#menu-button");
+    const navLinks = document.querySelector("#nav-links");
+    const menuLabel = document.querySelector("#menu-label");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      navLinks.classList.toggle("hidden", isOpen);
+      navLinks.classList.toggle("flex", !isOpen);
+      navLinks.classList.toggle("flex-col", !isOpen);
+      navLinks.classList.toggle("items-stretch", !isOpen);
+      menuLabel.textContent = isOpen ? "Menu" : "Close";
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (window.innerWidth < 768) {
+          navLinks.classList.add("hidden");
+          navLinks.classList.remove("flex", "flex-col", "items-stretch");
+          menuButton.setAttribute("aria-expanded", "false");
+          menuLabel.textContent = "Menu";
+        }
+      });
+    });
+
+    document.querySelector("#year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
